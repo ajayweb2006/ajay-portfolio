@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { FiGithub, FiExternalLink } from "react-icons/fi";
 
 const projects = [
-  {
+      {
     title: "Digital Notice Board System",
     description:
       "A web-based notice board for real-time college announcements with role-based login for admins and students.",
@@ -18,6 +18,7 @@ const projects = [
       "HTML",
       "CSS",
     ],
+    github: "https://github.com/ajayweb2006/Digital-notice-board.git",
   },
   {
     title: "Voting System",
@@ -78,9 +79,9 @@ export default function Projects() {
 
                 <div className="flex gap-3 text-xl text-slate-500">
                   <a
-                    href="https://github.com/ajayweb2006"
+                    href={project.github}
                     target="_blank"
-                    rel="noreferrer"
+                    rel="noopener noreferrer"
                     className="hover:text-sky-400"
                   >
                     <FiGithub />
